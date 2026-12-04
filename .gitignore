@@ -1,0 +1,11 @@
+# macOS & Windows
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian workspace & volatile cache
+.obsidian/workspace.json
+.obsidian/workspace*.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/

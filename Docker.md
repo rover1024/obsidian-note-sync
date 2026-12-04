@@ -12,11 +12,9 @@
 ```bash
 docker pull <images>:version
 
-
 docker tag <image>:version <image2>:version
 
 docker push <remoteUrl>
-
 
 docker run -it -p 80:80 hello-world
 

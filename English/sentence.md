@@ -1,3 +1,4 @@
 - **The life of man is a self-evolving circle** - 人的一生，是一个不断自行扩展的圆
 - **If thou gaze long into an abyss, the abyss will also gaze into thee.** - 当你深渊时，深渊也会凝视你。
 - **I think, hence I am.** - 我思，故我在。
+- Tranquillity is nothing else than the good ordering of the mind. - 宁静，归根结底是内心井然有序。
