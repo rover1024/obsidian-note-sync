@@ -10,8 +10,6 @@ Anthony's VS Code Settings
 .vscode/extensions.json
 .vscode/global.code-snippets
 ```
-
-
 ## setting
 
 ### .vscode/settings.json
